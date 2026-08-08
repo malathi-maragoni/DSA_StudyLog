@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
