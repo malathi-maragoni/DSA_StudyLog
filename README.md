@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0292-nim-game](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0292-nim-game/) | Easy |
 | [0507-perfect-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0507-perfect-number/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
@@ -57,4 +58,24 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2180-count-integers-with-even-digit-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0292-nim-game/) | Easy |
+## Minimax
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0292-nim-game/) | Easy |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0292-nim-game/) | Easy |
+## Nim Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0292-nim-game/) | Easy |
+## Impartial Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0292-nim-game/) | Easy |
 <!---LeetCode Topics End-->
