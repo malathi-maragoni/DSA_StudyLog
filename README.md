@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0162-find-peak-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0162-find-peak-element/) | Medium |
 | [0169-majority-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0229-majority-element-ii/) | Medium |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -22,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0292-nim-game](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0292-nim-game/) | Easy |
 | [0507-perfect-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0507-perfect-number/) | Easy |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
@@ -78,4 +80,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0292-nim-game/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 <!---LeetCode Topics End-->
