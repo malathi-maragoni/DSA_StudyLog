@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0011-container-with-most-water/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0162-find-peak-element/) | Medium |
@@ -99,4 +100,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0011-container-with-most-water/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0011-container-with-most-water/) | Medium |
 <!---LeetCode Topics End-->
