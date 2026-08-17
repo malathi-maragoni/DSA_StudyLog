@@ -107,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0020-valid-parentheses/) | Easy |
 | [0058-length-of-last-word](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0058-length-of-last-word/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 ## Two Pointers
@@ -126,4 +127,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0020-valid-parentheses/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
