@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0162-find-peak-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0162-find-peak-element/) | Medium |
 | [0169-majority-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0229-majority-element-ii/) | Medium |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3024-type-of-triangle](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3024-type-of-triangle/) | Easy |
@@ -136,8 +137,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0020-valid-parentheses/) | Easy |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0020-valid-parentheses/) | Easy |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 <!---LeetCode Topics End-->
