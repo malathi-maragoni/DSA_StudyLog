@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0015-3sum/) | Medium |
 | [0031-next-permutation](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0031-next-permutation/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -54,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0015-3sum/) | Medium |
 | [0169-majority-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0229-majority-element-ii/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
@@ -116,6 +118,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0015-3sum/) | Medium |
 | [0031-next-permutation](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0031-next-permutation/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
