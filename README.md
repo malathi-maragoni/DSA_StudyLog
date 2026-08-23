@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0015-3sum/) | Medium |
 | [0031-next-permutation](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0031-next-permutation/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0053-maximum-subarray](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0053-maximum-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0162-find-peak-element/) | Medium |
 | [0169-majority-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0169-majority-element/) | Easy |
@@ -55,6 +56,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0169-majority-element/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -155,6 +157,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0053-maximum-subarray/) | Medium |
 | [0070-climbing-stairs](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0070-climbing-stairs/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
