@@ -45,6 +45,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3024-type-of-triangle](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3024-type-of-triangle/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
+| [3870-count-commas-in-range](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3870-count-commas-in-range/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
