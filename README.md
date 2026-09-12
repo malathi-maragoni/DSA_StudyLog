@@ -56,6 +56,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0001-two-sum/) | Easy |
 | [0169-majority-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0229-majority-element-ii/) | Medium |
+| [0389-find-the-difference](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0389-find-the-difference/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Divide and Conquer
@@ -69,6 +70,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0015-3sum/) | Medium |
 | [0169-majority-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0229-majority-element-ii/) | Medium |
+| [0389-find-the-difference](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0389-find-the-difference/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3024-type-of-triangle](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3024-type-of-triangle/) | Easy |
 ## Counting
@@ -127,6 +129,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0020-valid-parentheses](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0020-valid-parentheses/) | Easy |
 | [0058-length-of-last-word](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0058-length-of-last-word/) | Easy |
 | [0344-reverse-string](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0344-reverse-string/) | Easy |
+| [0389-find-the-difference](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0389-find-the-difference/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -147,6 +150,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0389-find-the-difference](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0389-find-the-difference/) | Easy |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
