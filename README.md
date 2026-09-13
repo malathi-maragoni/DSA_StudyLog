@@ -60,6 +60,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0229-majority-element-ii](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0229-majority-element-ii/) | Medium |
 | [0389-find-the-difference](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0389-find-the-difference/) | Easy |
 | [0575-distribute-candies](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0575-distribute-candies/) | Easy |
+| [0771-jewels-and-stones](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0771-jewels-and-stones/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Divide and Conquer
@@ -133,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0058-length-of-last-word](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0058-length-of-last-word/) | Easy |
 | [0344-reverse-string](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0344-reverse-string/) | Easy |
 | [0389-find-the-difference](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0389-find-the-difference/) | Easy |
+| [0771-jewels-and-stones](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0771-jewels-and-stones/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
