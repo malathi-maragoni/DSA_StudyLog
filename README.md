@@ -40,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0070-climbing-stairs/) | Easy |
 | [0292-nim-game](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0292-nim-game/) | Easy |
 | [0507-perfect-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0507-perfect-number/) | Easy |
+| [0836-rectangle-overlap](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0836-rectangle-overlap/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
@@ -186,4 +187,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0054-spiral-matrix](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0054-spiral-matrix/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3142-check-if-grid-satisfies-conditions/) | Easy |
+## Geometry
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0836-rectangle-overlap](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0836-rectangle-overlap/) | Easy |
 <!---LeetCode Topics End-->
