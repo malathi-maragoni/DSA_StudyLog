@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0162-find-peak-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0162-find-peak-element/) | Medium |
 | [0169-majority-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0229-majority-element-ii/) | Medium |
+| [0463-island-perimeter](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0463-island-perimeter/) | Easy |
 | [0575-distribute-candies](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0575-distribute-candies/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1572-matrix-diagonal-sum/) | Easy |
@@ -185,10 +186,19 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0054-spiral-matrix/) | Medium |
+| [0463-island-perimeter](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0463-island-perimeter/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3142-check-if-grid-satisfies-conditions/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0836-rectangle-overlap](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0836-rectangle-overlap/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0463-island-perimeter](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0463-island-perimeter/) | Easy |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0463-island-perimeter](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0463-island-perimeter/) | Easy |
 <!---LeetCode Topics End-->
