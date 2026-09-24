@@ -40,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0070-climbing-stairs/) | Easy |
+| [0258-add-digits](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0258-add-digits/) | Easy |
 | [0292-nim-game](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0292-nim-game/) | Easy |
 | [0412-fizz-buzz](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0412-fizz-buzz/) | Easy |
 | [0507-perfect-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0507-perfect-number/) | Easy |
@@ -98,6 +99,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0054-spiral-matrix/) | Medium |
+| [0258-add-digits](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0258-add-digits/) | Easy |
 | [0412-fizz-buzz](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0412-fizz-buzz/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
@@ -124,6 +126,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0258-add-digits/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
