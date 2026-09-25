@@ -40,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0070-climbing-stairs/) | Easy |
+| [0202-happy-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0202-happy-number/) | Easy |
 | [0258-add-digits](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0258-add-digits/) | Easy |
 | [0292-nim-game](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0292-nim-game/) | Easy |
 | [0412-fizz-buzz](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0412-fizz-buzz/) | Easy |
@@ -64,6 +65,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0001-two-sum/) | Easy |
 | [0169-majority-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0169-majority-element/) | Easy |
+| [0202-happy-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0202-happy-number/) | Easy |
 | [0229-majority-element-ii](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0229-majority-element-ii/) | Medium |
 | [0389-find-the-difference](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0389-find-the-difference/) | Easy |
 | [0496-next-greater-element-i](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0496-next-greater-element-i/) | Easy |
@@ -155,6 +157,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0031-next-permutation/) | Medium |
+| [0202-happy-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0202-happy-number/) | Easy |
 | [0344-reverse-string](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0344-reverse-string/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -212,4 +215,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0463-island-perimeter](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0463-island-perimeter/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0202-happy-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0202-happy-number/) | Easy |
 <!---LeetCode Topics End-->
