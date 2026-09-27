@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2154-keep-multiplying-found-values-by-two/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3024-type-of-triangle](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3024-type-of-triangle/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
@@ -74,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0575-distribute-candies](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0575-distribute-candies/) | Easy |
 | [0771-jewels-and-stones](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0771-jewels-and-stones/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2154-keep-multiplying-found-values-by-two/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Divide and Conquer
@@ -89,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0229-majority-element-ii](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0229-majority-element-ii/) | Medium |
 | [0389-find-the-difference](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0389-find-the-difference/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2154-keep-multiplying-found-values-by-two/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3024-type-of-triangle](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3024-type-of-triangle/) | Easy |
 ## Counting
@@ -107,6 +110,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0054-spiral-matrix](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0054-spiral-matrix/) | Medium |
 | [0258-add-digits](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0258-add-digits/) | Easy |
 | [0412-fizz-buzz](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0412-fizz-buzz/) | Easy |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2154-keep-multiplying-found-values-by-two/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 ## Brainteaser
