@@ -21,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0463-island-perimeter](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0463-island-perimeter/) | Easy |
 | [0496-next-greater-element-i](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0496-next-greater-element-i/) | Easy |
 | [0575-distribute-candies](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0575-distribute-candies/) | Easy |
+| [1346-check-if-n-and-its-double-exist](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
@@ -36,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0033-search-in-rotated-sorted-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0162-find-peak-element/) | Medium |
+| [1346-check-if-n-and-its-double-exist](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -71,6 +73,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0496-next-greater-element-i](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0496-next-greater-element-i/) | Easy |
 | [0575-distribute-candies](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0575-distribute-candies/) | Easy |
 | [0771-jewels-and-stones](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0771-jewels-and-stones/) | Easy |
+| [1346-check-if-n-and-its-double-exist](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Divide and Conquer
@@ -85,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0169-majority-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0229-majority-element-ii/) | Medium |
 | [0389-find-the-difference](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0389-find-the-difference/) | Easy |
+| [1346-check-if-n-and-its-double-exist](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3024-type-of-triangle](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/3024-type-of-triangle/) | Easy |
 ## Counting
@@ -159,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0031-next-permutation](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0031-next-permutation/) | Medium |
 | [0202-happy-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0202-happy-number/) | Easy |
 | [0344-reverse-string](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0344-reverse-string/) | Easy |
+| [1346-check-if-n-and-its-double-exist](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
