@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0496-next-greater-element-i](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0496-next-greater-element-i/) | Easy |
 | [0575-distribute-candies](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0575-distribute-candies/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1572-matrix-diagonal-sum/) | Easy |
@@ -51,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0507-perfect-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0507-perfect-number/) | Easy |
 | [0836-rectangle-overlap](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0836-rectangle-overlap/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
