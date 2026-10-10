@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0026-remove-duplicates-from-sorted-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0031-next-permutation/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0042-trapping-rain-water](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0054-spiral-matrix/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -174,6 +175,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0031-next-permutation/) | Medium |
+| [0042-trapping-rain-water](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0042-trapping-rain-water/) | Hard |
 | [0202-happy-number](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0202-happy-number/) | Easy |
 | [0344-reverse-string](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0344-reverse-string/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
@@ -194,6 +196,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0020-valid-parentheses/) | Easy |
+| [0042-trapping-rain-water](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0042-trapping-rain-water/) | Hard |
 | [0496-next-greater-element-i](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0496-next-greater-element-i/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -205,11 +208,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0042-trapping-rain-water/) | Hard |
 | [0496-next-greater-element-i](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0496-next-greater-element-i/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0053-maximum-subarray/) | Medium |
 | [0070-climbing-stairs](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0070-climbing-stairs/) | Easy |
 ## Memoization
