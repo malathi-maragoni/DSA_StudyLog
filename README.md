@@ -168,6 +168,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1071-greatest-common-divisor-of-strings](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
