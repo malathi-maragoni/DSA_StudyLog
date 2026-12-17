@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0169-majority-element](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0229-majority-element-ii/) | Medium |
 | [0463-island-perimeter](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0463-island-perimeter/) | Easy |
+| [0485-max-consecutive-ones](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0496-next-greater-element-i](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0496-next-greater-element-i/) | Easy |
 | [0575-distribute-candies](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0575-distribute-candies/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/malathi-maragoni/DSA_StudyLog/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
